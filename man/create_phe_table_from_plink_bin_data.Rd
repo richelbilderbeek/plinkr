@@ -2,7 +2,7 @@
 % Please edit documentation in R/create_phe_table_from_plink_bin_data.R
 \name{create_phe_table_from_plink_bin_data}
 \alias{create_phe_table_from_plink_bin_data}
-\title{Create a single-phenotype table from the gentic mapping (\code{.fam}) table
+\title{Create a single-phenotype table from the genetic mapping (\code{.fam}) table
 within the PLINK binary data.}
 \usage{
 create_phe_table_from_plink_bin_data(plink_bin_data)
@@ -23,7 +23,7 @@ The column names match the PLINK names, see
 \url{https://www.cog-genomics.org/plink/1.9/input#pheno}
 }
 \description{
-Create a single-phenotype table from the gentic mapping (\code{.fam}) table
+Create a single-phenotype table from the genetic mapping (\code{.fam}) table
 within the PLINK binary data.
 }
 \details{

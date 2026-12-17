@@ -1,6 +1,6 @@
-#' Get the lowest non-zero value for a minor allelle frequency (MAF).
+#' Get the lowest non-zero value for a minor allele frequency (MAF).
 #'
-#' Get the lowest non-zero value for a minor allelle frequency (MAF),
+#' Get the lowest non-zero value for a minor allele frequency (MAF),
 #' which is the lowest representable non-zero floating-point value,
 #' also known as \code{.Machine$double.xmin} (see \link{.Machine})
 #' @examples

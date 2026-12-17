@@ -1,0 +1,17 @@
+# Only the website (in the 'docs' folder) is checked
+site/**
+/.github/.github/ISSUE_TEMPLATE/bug_report.md
+/.github/.github/ISSUE_TEMPLATE/custom.md
+/.github/.github/ISSUE_TEMPLATE/feature_request.md
+/.github/ISSUE_TEMPLATE/bug_report.md
+/.github/ISSUE_TEMPLATE/custom.md
+/.github/ISSUE_TEMPLATE/feature_request.md
+/CODE_OF_CONDUCT.md
+/CONTRIBUTING.md
+/NEWS.md
+/README.md
+/doc/faq.md
+/doc/install.md
+/doc/poster_sbw2021.md
+/doc/use_cases.md
+/scripts/bug_report_v1_9/notes.md

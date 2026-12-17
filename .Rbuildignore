@@ -34,3 +34,11 @@
 ^plink2\.log$
 ^README\.Rmd$
 ^CITATION\.cff$
+^docs$
+^zensical\.toml$
+^site$
+^\.markdownlint\.jsonc$
+^\.markdownlintignore$
+^\.spellcheck\.yml$
+^\.wordlist\.txt$
+^wordlist\.dic$

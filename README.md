@@ -332,3 +332,7 @@ reference](https://www.cog-genomics.org/plink2/formats).
 ## FAQ
 
 See [doc/faq.md](doc/faq.md)
+
+## Website
+
+See [the plinkr website](https://richelbilderbeek.github.io/plinkr/).

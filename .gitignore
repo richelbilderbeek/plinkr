@@ -58,3 +58,6 @@ plink.random_2.qassoc
 .phe
 sample_ids.txt
 plink2.log
+
+site/
+wordlist.dic

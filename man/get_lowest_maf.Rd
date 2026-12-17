@@ -2,12 +2,12 @@
 % Please edit documentation in R/get_lowest_maf.R
 \name{get_lowest_maf}
 \alias{get_lowest_maf}
-\title{Get the lowest non-zero value for a minor allelle frequency (MAF).}
+\title{Get the lowest non-zero value for a minor allele frequency (MAF).}
 \usage{
 get_lowest_maf()
 }
 \description{
-Get the lowest non-zero value for a minor allelle frequency (MAF),
+Get the lowest non-zero value for a minor allele frequency (MAF),
 which is the lowest representable non-zero floating-point value,
 also known as \code{.Machine$double.xmin} (see \link{.Machine})
 }

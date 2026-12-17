@@ -1,6 +1,6 @@
-#' Get the highest value for a minor allelle frequency (MAF).
+#' Get the highest value for a minor allele frequency (MAF).
 #'
-#' Get the highest value for a minor allelle frequency (MAF).
+#' Get the highest value for a minor allele frequency (MAF).
 #' which is the highest value possible below 0.5
 #' @examples
 #' get_heighest_maf()

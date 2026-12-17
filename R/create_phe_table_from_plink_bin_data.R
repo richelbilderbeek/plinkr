@@ -1,7 +1,7 @@
-#' Create a single-phenotype table from the gentic mapping (`.fam`) table
+#' Create a single-phenotype table from the genetic mapping (`.fam`) table
 #' within the PLINK binary data.
 #'
-#' Create a single-phenotype table from the gentic mapping (`.fam`) table
+#' Create a single-phenotype table from the genetic mapping (`.fam`) table
 #' within the PLINK binary data.
 #'
 #' The individuals' family and within-family ID's are copied.
