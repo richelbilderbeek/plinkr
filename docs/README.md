@@ -3,6 +3,7 @@
 
 # plinkr
 
+![plinkr logo](logo.svg){ align=right width="139" }
 Work with PLINK and PLINK2 from R.
 
 - Doing the first PLINK example:

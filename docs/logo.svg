@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo of the plinkr R package: a hexagon sticker, 43.9 x 50.8 mm -->
+<svg xmlns="http://www.w3.org/2000/svg" width="518.6" height="600" viewBox="0 0 518.6 600">
+  <title>plinkr</title>
+  <!-- Hexagon with border -->
+  <polygon points="259.3,6 513.4,153 513.4,447 259.3,594 5.2,447 5.2,153"
+           fill="#2d2a4a" stroke="#f48fb1" stroke-width="12" stroke-linejoin="round"/>
+
+  <!-- A Manhattan plot of a GWAS -->
+  <path d="M 165 160 V 392 H 370" fill="none" stroke="#d6dbe0" stroke-width="8"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 172 230 H 366" stroke="#d6dbe0" stroke-width="4" stroke-dasharray="12 9"/>
+  <circle cx="186" cy="344" r="7" fill="#f48fb1"/><circle cx="191" cy="317" r="7" fill="#f48fb1"/><circle cx="196" cy="331" r="7" fill="#f48fb1"/><circle cx="201" cy="300" r="7" fill="#f48fb1"/><circle cx="206" cy="352" r="7" fill="#f48fb1"/><circle cx="211" cy="310" r="7" fill="#f48fb1"/><circle cx="217" cy="323" r="7" fill="#d6dbe0"/><circle cx="222" cy="338" r="7" fill="#d6dbe0"/><circle cx="227" cy="294" r="7" fill="#d6dbe0"/><circle cx="232" cy="347" r="7" fill="#d6dbe0"/><circle cx="237" cy="313" r="7" fill="#d6dbe0"/><circle cx="242" cy="333" r="7" fill="#d6dbe0"/><circle cx="248" cy="304" r="7" fill="#f48fb1"/><circle cx="253" cy="341" r="7" fill="#f48fb1"/><circle cx="258" cy="321" r="7" fill="#f48fb1"/><circle cx="263" cy="288" r="7" fill="#f48fb1"/><circle cx="268" cy="331" r="7" fill="#f48fb1"/><circle cx="273" cy="350" r="7" fill="#f48fb1"/><circle cx="279" cy="334" r="7" fill="#d6dbe0"/><circle cx="284" cy="182" r="7" fill="#d6dbe0"/><circle cx="289" cy="222" r="7" fill="#d6dbe0"/><circle cx="294" cy="167" r="7" fill="#d6dbe0"/><circle cx="299" cy="263" r="7" fill="#d6dbe0"/><circle cx="304" cy="307" r="7" fill="#d6dbe0"/><circle cx="310" cy="313" r="7" fill="#f48fb1"/><circle cx="315" cy="346" r="7" fill="#f48fb1"/><circle cx="320" cy="298" r="7" fill="#f48fb1"/><circle cx="325" cy="328" r="7" fill="#f48fb1"/><circle cx="330" cy="337" r="7" fill="#f48fb1"/><circle cx="335" cy="310" r="7" fill="#f48fb1"/><circle cx="341" cy="327" r="7" fill="#d6dbe0"/><circle cx="346" cy="306" r="7" fill="#d6dbe0"/><circle cx="351" cy="342" r="7" fill="#d6dbe0"/><circle cx="356" cy="320" r="7" fill="#d6dbe0"/><circle cx="361" cy="292" r="7" fill="#d6dbe0"/><circle cx="366" cy="334" r="7" fill="#d6dbe0"/>
+
+  <!-- Name of the package -->
+  <text x="259.3" y="484" text-anchor="middle"
+        font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="bold"
+        font-size="84" fill="#ffffff">plinkr</text>
+</svg>
