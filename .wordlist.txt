@@ -13,6 +13,7 @@ al
 calc
 covariate
 covariates
+dataset
 epistatic
 et
 faq
